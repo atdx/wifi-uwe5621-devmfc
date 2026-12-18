@@ -4,7 +4,7 @@
 Makefile text eol=lf
 *.c text eol=lf
 *.h text eol=lf
-*.ini text eol=lf
+*.ini binary
 *.conf text eol=lf
 
 # Binaries
